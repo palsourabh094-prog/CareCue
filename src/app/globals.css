@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ring-purple: 0 0 0 3px rgba(83, 74, 183, 0.2);
+  --ring-teal: 0 0 0 3px rgba(29, 158, 117, 0.2);
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  @apply bg-neutral-light text-neutral-dark antialiased;
+  min-height: 100dvh;
+}
+
+/* Custom scrollbar for chat */
+.chat-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.chat-scroll::-webkit-scrollbar-thumb {
+  background: #e0e0e0;
+  border-radius: 4px;
+}
+
+.focus-ring-purple:focus-visible {
+  outline: none;
+  box-shadow: var(--ring-purple);
+}
+
+.focus-ring-teal:focus-visible {
+  outline: none;
+  box-shadow: var(--ring-teal);
+}
